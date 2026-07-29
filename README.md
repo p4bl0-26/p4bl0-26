@@ -48,7 +48,7 @@ and the AI design journey.
 [Portfolio](https://portfolio-himank-garg.vercel.app/) &nbsp;·&nbsp;
 [LinkedIn](https://www.linkedin.com/in/himank-garg-a80814410/) &nbsp;·&nbsp;
 [X](https://x.com/g_himank_26) &nbsp;·&nbsp;
-mailto — add your email here
+[M](himankgarg2604@gmail.com)
 
 </div>
 
